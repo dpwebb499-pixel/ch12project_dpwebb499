@@ -1,0 +1,29 @@
+body {
+    background-color: #eef4fc;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+input[type="email"], input[type="submit"] {
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #888;
+    border-radius: 4px;
+}
+
+input[type="submit"] {
+    background-color: #4A90E2;
+    color: white;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #357ABD;
+}
+
+.message {
+    color: #c0392b;
+    margin: 20px 0;
+    font-weight: bold;
+}
